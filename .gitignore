@@ -1,0 +1,17 @@
+# Visual Studio user state and temporary build products
+.vs/
+bin-int/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog/
+
+# Generated runtime state
+imgui.ini
+OpenGL_Info.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
